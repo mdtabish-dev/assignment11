@@ -149,7 +149,8 @@
   margin-right: 10px;
 }
 .details img{
-    width: 200px;
+    width: auto;
+    height: 400px;
 }
 @media (max-width: 768px) {
   .links{
